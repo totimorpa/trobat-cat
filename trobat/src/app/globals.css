@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+/*
+  trobat.cat — sistema visual
+  Paper fred de senyalística, tinta blau de Prússia, groc senyal (etiqueta de custòdia)
+  i cobalt per a tot el que és interactiu. Cap cantonada arrodonida.
+*/
+@theme {
+  --color-paper: #f3f4f1;
+  --color-paper-2: #e8eae5;
+  --color-ink: #0e1b2c;
+  --color-ink-2: #1b2b40;
+  --color-ink-3: #2a3c55;
+  --color-signal: #ffb400;
+  --color-signal-2: #ffd166;
+  --color-cobalt: #2340e6;
+  --color-cobalt-2: #1a30b3;
+  --color-go: #0f7b55;
+  --color-stop: #c8102e;
+  --color-rule: #cfd3cc;
+  --color-muted: #5a6473;
+
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-martian), ui-monospace, monospace;
+
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-full: 0;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  font-feature-settings: "ss01", "tnum" 0;
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 2px;
+}
+
+/* Titulars: Archivo condensada, la veu de la senyalística */
+.display {
+  font-stretch: 72%;
+  font-weight: 760;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+}
+.condensed {
+  font-stretch: 82%;
+}
+
+.ref {
+  font-family: var(--font-mono);
+  font-stretch: 90%;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Forma d'etiqueta: cantonada tallada en diagonal, recta */
+.tag-cut {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+.tag-cut-sm {
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%);
+}
+
+/* Botons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0 1.25rem;
+  font-weight: 600;
+  font-stretch: 90%;
+  border: 1.5px solid var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-paper);
+  transition: background-color 120ms, color 120ms, border-color 120ms;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover {
+  background: var(--color-ink-3);
+  border-color: var(--color-ink-3);
+}
+.btn-signal {
+  background: var(--color-signal);
+  color: var(--color-ink);
+  border-color: var(--color-signal);
+}
+.btn-signal:hover {
+  background: var(--color-signal-2);
+  border-color: var(--color-signal-2);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+}
+.btn-ghost:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+.btn-sm {
+  min-height: 2.25rem;
+  padding: 0 0.85rem;
+  font-size: 0.9rem;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Camps de formulari */
+.field-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+.field-hint {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  margin-top: 0.3rem;
+}
+.field-error {
+  display: block;
+  color: var(--color-stop);
+  font-size: 0.875rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+}
+.input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  background: #fff;
+  border: 1.5px solid var(--color-ink);
+  color: var(--color-ink);
+  font: inherit;
+}
+.input::placeholder {
+  color: #8a929d;
+}
+.input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 1.5px var(--color-cobalt);
+  border-color: var(--color-cobalt);
+}
+.input[aria-invalid="true"] {
+  border-color: var(--color-stop);
+}
+textarea.input {
+  min-height: 7rem;
+  resize: vertical;
+}
+select.input {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--color-ink) 50%),
+    linear-gradient(-45deg, transparent 50%, var(--color-ink) 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 12px) 50%;
+  background-size: 6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 2.5rem;
+}
+
+.link {
+  color: var(--color-cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Prosa de pàgines informatives */
+.prose-trobat {
+  max-width: 68ch;
+}
+.prose-trobat p + p {
+  margin-top: 1rem;
+}
+.prose-trobat h2 {
+  font-stretch: 80%;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  margin-top: 2.75rem;
+  margin-bottom: 0.75rem;
+}
+.prose-trobat ul {
+  margin-top: 0.75rem;
+  padding-left: 1.1rem;
+  list-style: square;
+}
+.prose-trobat li + li {
+  margin-top: 0.4rem;
+}
+
+/* Quadrícula tècnica de fons, molt subtil */
+.grid-bg {
+  background-image: linear-gradient(var(--color-rule) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-rule) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

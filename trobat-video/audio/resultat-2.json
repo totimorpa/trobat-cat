@@ -1,0 +1,667 @@
+{
+  "provider": "ElevenLabs",
+  "voices": {
+    "model": "eleven_v4",
+    "output_format": "mp3_44100_128",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "explainer_speed": 1,
+      "social_speed": 1.08
+    },
+    "by_language": {
+      "ca": {
+        "voice_name": "Artur - Warm Native Catalan",
+        "voice_id": "wbmsWCrRorQfV2e8Pva9",
+        "language_code": "ca"
+      },
+      "es": {
+        "voice_name": "Pepe Hidalgo - Spain Spanish",
+        "voice_id": "Bjo910sM1tlOHJqsdAWP",
+        "language_code": "es"
+      },
+      "en": {
+        "voice_name": "George - Warm, Captivating Storyteller",
+        "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+        "language_code": "en"
+      }
+    },
+    "pronunciation": {
+      "rule": "trobat.cat was synthesized as \"trobat punt cat\" in all languages",
+      "occurrences": 28,
+      "alignment_characters_remapped_to_original_script": true
+    }
+  },
+  "files": {
+    "explainer": [
+      {
+        "id": "s1",
+        "language": "es",
+        "audio": "explainer/es/s1.mp3",
+        "alignment": "explainer/es/s1.json",
+        "duration_seconds": 7.84
+      },
+      {
+        "id": "s2",
+        "language": "es",
+        "audio": "explainer/es/s2.mp3",
+        "alignment": "explainer/es/s2.json",
+        "duration_seconds": 9.44
+      },
+      {
+        "id": "s3",
+        "language": "es",
+        "audio": "explainer/es/s3.mp3",
+        "alignment": "explainer/es/s3.json",
+        "duration_seconds": 5.92
+      },
+      {
+        "id": "s4",
+        "language": "es",
+        "audio": "explainer/es/s4.mp3",
+        "alignment": "explainer/es/s4.json",
+        "duration_seconds": 11.92
+      },
+      {
+        "id": "s5",
+        "language": "es",
+        "audio": "explainer/es/s5.mp3",
+        "alignment": "explainer/es/s5.json",
+        "duration_seconds": 12.4
+      },
+      {
+        "id": "s6",
+        "language": "es",
+        "audio": "explainer/es/s6.mp3",
+        "alignment": "explainer/es/s6.json",
+        "duration_seconds": 14
+      },
+      {
+        "id": "s7",
+        "language": "es",
+        "audio": "explainer/es/s7.mp3",
+        "alignment": "explainer/es/s7.json",
+        "duration_seconds": 4.72
+      },
+      {
+        "id": "s1",
+        "language": "en",
+        "audio": "explainer/en/s1.mp3",
+        "alignment": "explainer/en/s1.json",
+        "duration_seconds": 8.72
+      },
+      {
+        "id": "s2",
+        "language": "en",
+        "audio": "explainer/en/s2.mp3",
+        "alignment": "explainer/en/s2.json",
+        "duration_seconds": 10
+      },
+      {
+        "id": "s3",
+        "language": "en",
+        "audio": "explainer/en/s3.mp3",
+        "alignment": "explainer/en/s3.json",
+        "duration_seconds": 6.08
+      },
+      {
+        "id": "s4",
+        "language": "en",
+        "audio": "explainer/en/s4.mp3",
+        "alignment": "explainer/en/s4.json",
+        "duration_seconds": 10.16
+      },
+      {
+        "id": "s5",
+        "language": "en",
+        "audio": "explainer/en/s5.mp3",
+        "alignment": "explainer/en/s5.json",
+        "duration_seconds": 11.2
+      },
+      {
+        "id": "s6",
+        "language": "en",
+        "audio": "explainer/en/s6.mp3",
+        "alignment": "explainer/en/s6.json",
+        "duration_seconds": 12.88
+      },
+      {
+        "id": "s7",
+        "language": "en",
+        "audio": "explainer/en/s7.mp3",
+        "alignment": "explainer/en/s7.json",
+        "duration_seconds": 4.88
+      }
+    ],
+    "social": [
+      {
+        "video": "perdut",
+        "id": "s1",
+        "language": "ca",
+        "audio": "social/perdut/ca/s1.mp3",
+        "alignment": "social/perdut/ca/s1.json",
+        "duration_seconds": 3.04
+      },
+      {
+        "video": "perdut",
+        "id": "s2",
+        "language": "ca",
+        "audio": "social/perdut/ca/s2.mp3",
+        "alignment": "social/perdut/ca/s2.json",
+        "duration_seconds": 4.48
+      },
+      {
+        "video": "perdut",
+        "id": "s3",
+        "language": "ca",
+        "audio": "social/perdut/ca/s3.mp3",
+        "alignment": "social/perdut/ca/s3.json",
+        "duration_seconds": 4.64
+      },
+      {
+        "video": "perdut",
+        "id": "s4",
+        "language": "ca",
+        "audio": "social/perdut/ca/s4.mp3",
+        "alignment": "social/perdut/ca/s4.json",
+        "duration_seconds": 2.72
+      },
+      {
+        "video": "perdut",
+        "id": "s5",
+        "language": "ca",
+        "audio": "social/perdut/ca/s5.mp3",
+        "alignment": "social/perdut/ca/s5.json",
+        "duration_seconds": 3.76
+      },
+      {
+        "video": "perdut",
+        "id": "s6",
+        "language": "ca",
+        "audio": "social/perdut/ca/s6.mp3",
+        "alignment": "social/perdut/ca/s6.json",
+        "duration_seconds": 4.16
+      },
+      {
+        "video": "perdut",
+        "id": "s1",
+        "language": "es",
+        "audio": "social/perdut/es/s1.mp3",
+        "alignment": "social/perdut/es/s1.json",
+        "duration_seconds": 3.36
+      },
+      {
+        "video": "perdut",
+        "id": "s2",
+        "language": "es",
+        "audio": "social/perdut/es/s2.mp3",
+        "alignment": "social/perdut/es/s2.json",
+        "duration_seconds": 5.36
+      },
+      {
+        "video": "perdut",
+        "id": "s3",
+        "language": "es",
+        "audio": "social/perdut/es/s3.mp3",
+        "alignment": "social/perdut/es/s3.json",
+        "duration_seconds": 5.76
+      },
+      {
+        "video": "perdut",
+        "id": "s4",
+        "language": "es",
+        "audio": "social/perdut/es/s4.mp3",
+        "alignment": "social/perdut/es/s4.json",
+        "duration_seconds": 3.44
+      },
+      {
+        "video": "perdut",
+        "id": "s5",
+        "language": "es",
+        "audio": "social/perdut/es/s5.mp3",
+        "alignment": "social/perdut/es/s5.json",
+        "duration_seconds": 3.84
+      },
+      {
+        "video": "perdut",
+        "id": "s6",
+        "language": "es",
+        "audio": "social/perdut/es/s6.mp3",
+        "alignment": "social/perdut/es/s6.json",
+        "duration_seconds": 4.96
+      },
+      {
+        "video": "perdut",
+        "id": "s1",
+        "language": "en",
+        "audio": "social/perdut/en/s1.mp3",
+        "alignment": "social/perdut/en/s1.json",
+        "duration_seconds": 2.88
+      },
+      {
+        "video": "perdut",
+        "id": "s2",
+        "language": "en",
+        "audio": "social/perdut/en/s2.mp3",
+        "alignment": "social/perdut/en/s2.json",
+        "duration_seconds": 4.64
+      },
+      {
+        "video": "perdut",
+        "id": "s3",
+        "language": "en",
+        "audio": "social/perdut/en/s3.mp3",
+        "alignment": "social/perdut/en/s3.json",
+        "duration_seconds": 5.36
+      },
+      {
+        "video": "perdut",
+        "id": "s4",
+        "language": "en",
+        "audio": "social/perdut/en/s4.mp3",
+        "alignment": "social/perdut/en/s4.json",
+        "duration_seconds": 3.04
+      },
+      {
+        "video": "perdut",
+        "id": "s5",
+        "language": "en",
+        "audio": "social/perdut/en/s5.mp3",
+        "alignment": "social/perdut/en/s5.json",
+        "duration_seconds": 3.92
+      },
+      {
+        "video": "perdut",
+        "id": "s6",
+        "language": "en",
+        "audio": "social/perdut/en/s6.mp3",
+        "alignment": "social/perdut/en/s6.json",
+        "duration_seconds": 4.88
+      },
+      {
+        "video": "trobat",
+        "id": "s1",
+        "language": "ca",
+        "audio": "social/trobat/ca/s1.mp3",
+        "alignment": "social/trobat/ca/s1.json",
+        "duration_seconds": 3.2
+      },
+      {
+        "video": "trobat",
+        "id": "s2",
+        "language": "ca",
+        "audio": "social/trobat/ca/s2.mp3",
+        "alignment": "social/trobat/ca/s2.json",
+        "duration_seconds": 4.48
+      },
+      {
+        "video": "trobat",
+        "id": "s3",
+        "language": "ca",
+        "audio": "social/trobat/ca/s3.mp3",
+        "alignment": "social/trobat/ca/s3.json",
+        "duration_seconds": 3.44
+      },
+      {
+        "video": "trobat",
+        "id": "s4",
+        "language": "ca",
+        "audio": "social/trobat/ca/s4.mp3",
+        "alignment": "social/trobat/ca/s4.json",
+        "duration_seconds": 4.64
+      },
+      {
+        "video": "trobat",
+        "id": "s5",
+        "language": "ca",
+        "audio": "social/trobat/ca/s5.mp3",
+        "alignment": "social/trobat/ca/s5.json",
+        "duration_seconds": 3.92
+      },
+      {
+        "video": "trobat",
+        "id": "s1",
+        "language": "es",
+        "audio": "social/trobat/es/s1.mp3",
+        "alignment": "social/trobat/es/s1.json",
+        "duration_seconds": 3.84
+      },
+      {
+        "video": "trobat",
+        "id": "s2",
+        "language": "es",
+        "audio": "social/trobat/es/s2.mp3",
+        "alignment": "social/trobat/es/s2.json",
+        "duration_seconds": 5.04
+      },
+      {
+        "video": "trobat",
+        "id": "s3",
+        "language": "es",
+        "audio": "social/trobat/es/s3.mp3",
+        "alignment": "social/trobat/es/s3.json",
+        "duration_seconds": 4.56
+      },
+      {
+        "video": "trobat",
+        "id": "s4",
+        "language": "es",
+        "audio": "social/trobat/es/s4.mp3",
+        "alignment": "social/trobat/es/s4.json",
+        "duration_seconds": 5.12
+      },
+      {
+        "video": "trobat",
+        "id": "s5",
+        "language": "es",
+        "audio": "social/trobat/es/s5.mp3",
+        "alignment": "social/trobat/es/s5.json",
+        "duration_seconds": 4.64
+      },
+      {
+        "video": "trobat",
+        "id": "s1",
+        "language": "en",
+        "audio": "social/trobat/en/s1.mp3",
+        "alignment": "social/trobat/en/s1.json",
+        "duration_seconds": 3.12
+      },
+      {
+        "video": "trobat",
+        "id": "s2",
+        "language": "en",
+        "audio": "social/trobat/en/s2.mp3",
+        "alignment": "social/trobat/en/s2.json",
+        "duration_seconds": 4.88
+      },
+      {
+        "video": "trobat",
+        "id": "s3",
+        "language": "en",
+        "audio": "social/trobat/en/s3.mp3",
+        "alignment": "social/trobat/en/s3.json",
+        "duration_seconds": 3.92
+      },
+      {
+        "video": "trobat",
+        "id": "s4",
+        "language": "en",
+        "audio": "social/trobat/en/s4.mp3",
+        "alignment": "social/trobat/en/s4.json",
+        "duration_seconds": 4.72
+      },
+      {
+        "video": "trobat",
+        "id": "s5",
+        "language": "en",
+        "audio": "social/trobat/en/s5.mp3",
+        "alignment": "social/trobat/en/s5.json",
+        "duration_seconds": 4.64
+      },
+      {
+        "video": "corea",
+        "id": "s1",
+        "language": "ca",
+        "audio": "social/corea/ca/s1.mp3",
+        "alignment": "social/corea/ca/s1.json",
+        "duration_seconds": 3.36
+      },
+      {
+        "video": "corea",
+        "id": "s2",
+        "language": "ca",
+        "audio": "social/corea/ca/s2.mp3",
+        "alignment": "social/corea/ca/s2.json",
+        "duration_seconds": 5.84
+      },
+      {
+        "video": "corea",
+        "id": "s3",
+        "language": "ca",
+        "audio": "social/corea/ca/s3.mp3",
+        "alignment": "social/corea/ca/s3.json",
+        "duration_seconds": 4.4
+      },
+      {
+        "video": "corea",
+        "id": "s4",
+        "language": "ca",
+        "audio": "social/corea/ca/s4.mp3",
+        "alignment": "social/corea/ca/s4.json",
+        "duration_seconds": 5.76
+      },
+      {
+        "video": "corea",
+        "id": "s5",
+        "language": "ca",
+        "audio": "social/corea/ca/s5.mp3",
+        "alignment": "social/corea/ca/s5.json",
+        "duration_seconds": 4.08
+      },
+      {
+        "video": "corea",
+        "id": "s1",
+        "language": "es",
+        "audio": "social/corea/es/s1.mp3",
+        "alignment": "social/corea/es/s1.json",
+        "duration_seconds": 3.84
+      },
+      {
+        "video": "corea",
+        "id": "s2",
+        "language": "es",
+        "audio": "social/corea/es/s2.mp3",
+        "alignment": "social/corea/es/s2.json",
+        "duration_seconds": 6.64
+      },
+      {
+        "video": "corea",
+        "id": "s3",
+        "language": "es",
+        "audio": "social/corea/es/s3.mp3",
+        "alignment": "social/corea/es/s3.json",
+        "duration_seconds": 5.28
+      },
+      {
+        "video": "corea",
+        "id": "s4",
+        "language": "es",
+        "audio": "social/corea/es/s4.mp3",
+        "alignment": "social/corea/es/s4.json",
+        "duration_seconds": 6.56
+      },
+      {
+        "video": "corea",
+        "id": "s5",
+        "language": "es",
+        "audio": "social/corea/es/s5.mp3",
+        "alignment": "social/corea/es/s5.json",
+        "duration_seconds": 4.08
+      },
+      {
+        "video": "corea",
+        "id": "s1",
+        "language": "en",
+        "audio": "social/corea/en/s1.mp3",
+        "alignment": "social/corea/en/s1.json",
+        "duration_seconds": 4.16
+      },
+      {
+        "video": "corea",
+        "id": "s2",
+        "language": "en",
+        "audio": "social/corea/en/s2.mp3",
+        "alignment": "social/corea/en/s2.json",
+        "duration_seconds": 6
+      },
+      {
+        "video": "corea",
+        "id": "s3",
+        "language": "en",
+        "audio": "social/corea/en/s3.mp3",
+        "alignment": "social/corea/en/s3.json",
+        "duration_seconds": 6
+      },
+      {
+        "video": "corea",
+        "id": "s4",
+        "language": "en",
+        "audio": "social/corea/en/s4.mp3",
+        "alignment": "social/corea/en/s4.json",
+        "duration_seconds": 6.16
+      },
+      {
+        "video": "corea",
+        "id": "s5",
+        "language": "en",
+        "audio": "social/corea/en/s5.mp3",
+        "alignment": "social/corea/en/s5.json",
+        "duration_seconds": 3.92
+      },
+      {
+        "video": "proves",
+        "id": "s1",
+        "language": "ca",
+        "audio": "social/proves/ca/s1.mp3",
+        "alignment": "social/proves/ca/s1.json",
+        "duration_seconds": 3.6
+      },
+      {
+        "video": "proves",
+        "id": "s2",
+        "language": "ca",
+        "audio": "social/proves/ca/s2.mp3",
+        "alignment": "social/proves/ca/s2.json",
+        "duration_seconds": 4.72
+      },
+      {
+        "video": "proves",
+        "id": "s3",
+        "language": "ca",
+        "audio": "social/proves/ca/s3.mp3",
+        "alignment": "social/proves/ca/s3.json",
+        "duration_seconds": 5.68
+      },
+      {
+        "video": "proves",
+        "id": "s4",
+        "language": "ca",
+        "audio": "social/proves/ca/s4.mp3",
+        "alignment": "social/proves/ca/s4.json",
+        "duration_seconds": 5.28
+      },
+      {
+        "video": "proves",
+        "id": "s5",
+        "language": "ca",
+        "audio": "social/proves/ca/s5.mp3",
+        "alignment": "social/proves/ca/s5.json",
+        "duration_seconds": 4
+      },
+      {
+        "video": "proves",
+        "id": "s1",
+        "language": "es",
+        "audio": "social/proves/es/s1.mp3",
+        "alignment": "social/proves/es/s1.json",
+        "duration_seconds": 4
+      },
+      {
+        "video": "proves",
+        "id": "s2",
+        "language": "es",
+        "audio": "social/proves/es/s2.mp3",
+        "alignment": "social/proves/es/s2.json",
+        "duration_seconds": 5.28
+      },
+      {
+        "video": "proves",
+        "id": "s3",
+        "language": "es",
+        "audio": "social/proves/es/s3.mp3",
+        "alignment": "social/proves/es/s3.json",
+        "duration_seconds": 6.72
+      },
+      {
+        "video": "proves",
+        "id": "s4",
+        "language": "es",
+        "audio": "social/proves/es/s4.mp3",
+        "alignment": "social/proves/es/s4.json",
+        "duration_seconds": 5.84
+      },
+      {
+        "video": "proves",
+        "id": "s5",
+        "language": "es",
+        "audio": "social/proves/es/s5.mp3",
+        "alignment": "social/proves/es/s5.json",
+        "duration_seconds": 3.76
+      },
+      {
+        "video": "proves",
+        "id": "s1",
+        "language": "en",
+        "audio": "social/proves/en/s1.mp3",
+        "alignment": "social/proves/en/s1.json",
+        "duration_seconds": 3.92
+      },
+      {
+        "video": "proves",
+        "id": "s2",
+        "language": "en",
+        "audio": "social/proves/en/s2.mp3",
+        "alignment": "social/proves/en/s2.json",
+        "duration_seconds": 5.92
+      },
+      {
+        "video": "proves",
+        "id": "s3",
+        "language": "en",
+        "audio": "social/proves/en/s3.mp3",
+        "alignment": "social/proves/en/s3.json",
+        "duration_seconds": 6
+      },
+      {
+        "video": "proves",
+        "id": "s4",
+        "language": "en",
+        "audio": "social/proves/en/s4.mp3",
+        "alignment": "social/proves/en/s4.json",
+        "duration_seconds": 6
+      },
+      {
+        "video": "proves",
+        "id": "s5",
+        "language": "en",
+        "audio": "social/proves/en/s5.mp3",
+        "alignment": "social/proves/en/s5.json",
+        "duration_seconds": 3.92
+      }
+    ]
+  },
+  "music": {
+    "model": "music_v2_5",
+    "instrumental": true,
+    "target_bpm": 115,
+    "file": "music/social.mp3",
+    "duration_seconds": 40.032,
+    "output": {
+      "codec": "mp3",
+      "sample_rate_hz": 48000,
+      "bit_rate_bps": 192000,
+      "channels": 2
+    }
+  },
+  "validation": {
+    "expected_voice_segments": 77,
+    "generated_voice_segments": 77,
+    "non_empty_mp3_files": "passed (78/78)",
+    "ffprobe": "passed (78/78)",
+    "decode_test": "passed (78/78)",
+    "alignment_character_counts": "passed (77/77)",
+    "alignment_text_matches_script": "passed (77/77)",
+    "alignment_times_monotonic_and_within_audio": "passed (77/77)"
+  },
+  "problems": []
+}

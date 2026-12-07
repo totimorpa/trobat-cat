@@ -1,0 +1,26 @@
+# secrets — never commit
+CREDENCIALS-ADMIN.txt
+.env*
+!.env.example
+.vercel
+
+# dependencies & build output
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# local data (PGlite database, uploaded photos)
+trobat/.data/
+
+# video: logs, scratch renders, duplicates of trobat/public/video
+trobat-video/audio/*.log
+trobat-video/out-render.log
+trobat-video/out/com-funciona.*
+trobat-video/out/explicatiu/*.mp4
+trobat-video/**/social/corea/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*

@@ -1,0 +1,79 @@
+{
+  "voice": {
+    "provider": "ElevenLabs",
+    "model": "eleven_v4",
+    "voice_name": "Artur - Warm Native Catalan",
+    "voice_id": "wbmsWCrRorQfV2e8Pva9",
+    "language": "ca",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "output_format": "mp3_44100_128"
+    },
+    "files": [
+      {
+        "id": "s1",
+        "audio": "voice/s1.mp3",
+        "alignment": "voice/s1.json",
+        "duration_seconds": 6.64
+      },
+      {
+        "id": "s2",
+        "audio": "voice/s2.mp3",
+        "alignment": "voice/s2.json",
+        "duration_seconds": 9.12
+      },
+      {
+        "id": "s3",
+        "audio": "voice/s3.mp3",
+        "alignment": "voice/s3.json",
+        "duration_seconds": 5.12
+      },
+      {
+        "id": "s4",
+        "audio": "voice/s4.mp3",
+        "alignment": "voice/s4.json",
+        "duration_seconds": 10.88
+      },
+      {
+        "id": "s5",
+        "audio": "voice/s5.mp3",
+        "alignment": "voice/s5.json",
+        "duration_seconds": 10.64
+      },
+      {
+        "id": "s6",
+        "audio": "voice/s6.mp3",
+        "alignment": "voice/s6.json",
+        "duration_seconds": 12.32
+      },
+      {
+        "id": "s7",
+        "audio": "voice/s7.mp3",
+        "alignment": "voice/s7.json",
+        "duration_seconds": 4.0
+      }
+    ]
+  },
+  "music": {
+    "provider": "ElevenLabs",
+    "model": "Music v2.5",
+    "title": "Calm Signal",
+    "instrumental": true,
+    "file": "music/bed.mp3",
+    "duration_seconds": 100.048958,
+    "output": {
+      "codec": "mp3",
+      "sample_rate_hz": 44100,
+      "bit_rate_bps": 192000,
+      "channels": 2
+    }
+  },
+  "validation": {
+    "ffprobe": "passed",
+    "decode_test": "passed",
+    "alignment_character_counts": "passed",
+    "alignment_text_matches_script": "passed"
+  },
+  "problems": []
+}

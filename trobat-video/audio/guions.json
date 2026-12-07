@@ -1,0 +1,351 @@
+{
+  "explainer": {
+    "ca": "audio/guio.json (ja generat; no el tornis a generar)",
+    "es": [
+      {
+        "id": "s1",
+        "text": "Pierdes la cartera en Girona, el móvil en el metro de Barcelona, o las llaves en un parque de Lleida. ¿Dónde vas a buscarlo?"
+      },
+      {
+        "id": "s2",
+        "text": "Hoy, cada ayuntamiento, cada comisaría y cada estación guarda los objetos por su cuenta. Solo en Barcelona llegan unos veinte mil cada año."
+      },
+      {
+        "id": "s3",
+        "text": "trobat.cat los reúne todos en un solo registro público, abierto a todo el mundo."
+      },
+      {
+        "id": "s4",
+        "text": "Escribe qué has perdido, o navega por el mapa: elige una provincia, y después el municipio. Cada objeto tiene su ficha, con dónde se encontró y dónde puedes ir a recogerlo."
+      },
+      {
+        "id": "s5",
+        "text": "Para recuperarlo, envía una solicitud con detalles que solo sepas tú. Cuando vayas, te pedirán el DNI y pruebas de que es tuyo. Y si no las tienes, el equipo de soporte te ayuda."
+      },
+      {
+        "id": "s6",
+        "text": "Y si eres tú quien encuentra algo, registrarlo cuesta dos minutos: qué es, dónde y cuándo lo encontraste, y dónde se puede recoger. Tendrás un enlace privado para ver quién lo reclama y marcarlo como devuelto."
+      },
+      {
+        "id": "s7",
+        "text": "trobat.cat. Lo que pierdes, en un solo lugar."
+      }
+    ],
+    "en": [
+      {
+        "id": "s1",
+        "text": "You lose your wallet in Girona, your phone on the Barcelona metro, or your keys in a park in Lleida. Where do you even start looking?"
+      },
+      {
+        "id": "s2",
+        "text": "Today, every town hall, police station and train station keeps lost items on its own. Barcelona alone receives around twenty thousand a year."
+      },
+      {
+        "id": "s3",
+        "text": "trobat.cat brings them all together in one public register, open to everyone."
+      },
+      {
+        "id": "s4",
+        "text": "Type what you lost, or browse the map: pick a province, then a town. Every item has its own page, showing where it was found and where you can pick it up."
+      },
+      {
+        "id": "s5",
+        "text": "To get it back, send a request with details only you would know. When you go, they'll ask for your ID and proof that it's yours. And if you don't have any, our support team will help."
+      },
+      {
+        "id": "s6",
+        "text": "And if you're the one who finds something, registering it takes two minutes: what it is, where and when you found it, and where it can be collected. You'll get a private link to see who claims it and mark it as returned."
+      },
+      {
+        "id": "s7",
+        "text": "trobat.cat. Everything you lose, in one place."
+      }
+    ]
+  },
+  "social": {
+    "perdut": {
+      "ca": [
+        {
+          "id": "s1",
+          "text": "Has perdut la cartera, el mòbil o les claus?"
+        },
+        {
+          "id": "s2",
+          "text": "No cal que truquis a l'ajuntament, a la policia i a l'estació, un per un."
+        },
+        {
+          "id": "s3",
+          "text": "A trobat.cat hi ha tots els objectes trobats, en un sol lloc."
+        },
+        {
+          "id": "s4",
+          "text": "Busca'l pel nom, o escriu on l'has perdut."
+        },
+        {
+          "id": "s5",
+          "text": "Obre la fitxa i veuràs on és, i com anar-lo a buscar."
+        },
+        {
+          "id": "s6",
+          "text": "trobat.cat. Si ho has perdut, potser algú ja ho ha trobat."
+        }
+      ],
+      "es": [
+        {
+          "id": "s1",
+          "text": "¿Has perdido la cartera, el móvil o las llaves?"
+        },
+        {
+          "id": "s2",
+          "text": "No hace falta que llames al ayuntamiento, a la policía y a la estación, uno por uno."
+        },
+        {
+          "id": "s3",
+          "text": "En trobat.cat están todos los objetos encontrados, en un solo lugar."
+        },
+        {
+          "id": "s4",
+          "text": "Búscalo por el nombre, o escribe dónde lo perdiste."
+        },
+        {
+          "id": "s5",
+          "text": "Abre la ficha y verás dónde está, y cómo ir a buscarlo."
+        },
+        {
+          "id": "s6",
+          "text": "trobat.cat. Si lo has perdido, quizá alguien ya lo ha encontrado."
+        }
+      ],
+      "en": [
+        {
+          "id": "s1",
+          "text": "Lost your wallet, your phone, or your keys?"
+        },
+        {
+          "id": "s2",
+          "text": "No need to call the town hall, the police and the station, one by one."
+        },
+        {
+          "id": "s3",
+          "text": "trobat.cat lists every item that's been found, in one place."
+        },
+        {
+          "id": "s4",
+          "text": "Search by name, or type where you lost it."
+        },
+        {
+          "id": "s5",
+          "text": "Open its page to see where it is, and how to go and get it."
+        },
+        {
+          "id": "s6",
+          "text": "trobat.cat. If you lost it, someone may have already found it."
+        }
+      ]
+    },
+    "trobat": {
+      "ca": [
+        {
+          "id": "s1",
+          "text": "Has trobat unes claus a terra. I ara què?"
+        },
+        {
+          "id": "s2",
+          "text": "Fes-hi una foto i registra-les a trobat.cat. Són dos minuts."
+        },
+        {
+          "id": "s3",
+          "text": "Escriu l'adreça on les has trobat, i on es poden recollir."
+        },
+        {
+          "id": "s4",
+          "text": "No cal que donis el teu telèfon: tindràs un enllaç privat per veure qui les reclama."
+        },
+        {
+          "id": "s5",
+          "text": "Així, qui les busca, les troba. trobat.cat."
+        }
+      ],
+      "es": [
+        {
+          "id": "s1",
+          "text": "Has encontrado unas llaves en el suelo. ¿Y ahora qué?"
+        },
+        {
+          "id": "s2",
+          "text": "Hazles una foto y regístralas en trobat.cat. Son dos minutos."
+        },
+        {
+          "id": "s3",
+          "text": "Escribe la dirección donde las encontraste, y dónde se pueden recoger."
+        },
+        {
+          "id": "s4",
+          "text": "No hace falta que des tu teléfono: tendrás un enlace privado para ver quién las reclama."
+        },
+        {
+          "id": "s5",
+          "text": "Así, quien las busca, las encuentra. trobat.cat."
+        }
+      ],
+      "en": [
+        {
+          "id": "s1",
+          "text": "You found some keys on the street. Now what?"
+        },
+        {
+          "id": "s2",
+          "text": "Take a photo and register them on trobat.cat. It takes two minutes."
+        },
+        {
+          "id": "s3",
+          "text": "Type the address where you found them, and where they can be picked up."
+        },
+        {
+          "id": "s4",
+          "text": "No need to share your phone number: you'll get a private link to see who claims them."
+        },
+        {
+          "id": "s5",
+          "text": "So whoever is looking for them, finds them. trobat.cat."
+        }
+      ]
+    },
+    "corea": {
+      "ca": [
+        {
+          "id": "s1",
+          "text": "A Corea del Sud, una amiga va perdre la bossa pel carrer."
+        },
+        {
+          "id": "s2",
+          "text": "Una hora després, algú l'havia registrada en un portal públic. Aquell mateix dia la tornava a tenir."
+        },
+        {
+          "id": "s3",
+          "text": "Aquí, cada ajuntament, comissaria i estació ho guarda pel seu compte."
+        },
+        {
+          "id": "s4",
+          "text": "trobat.cat porta aquella idea aquí: un sol registre públic, per a tothom."
+        },
+        {
+          "id": "s5",
+          "text": "Si perds alguna cosa, comença per aquí. trobat.cat."
+        }
+      ],
+      "es": [
+        {
+          "id": "s1",
+          "text": "En Corea del Sur, una amiga perdió el bolso por la calle."
+        },
+        {
+          "id": "s2",
+          "text": "Una hora después, alguien lo había registrado en un portal público. Ese mismo día lo volvía a tener."
+        },
+        {
+          "id": "s3",
+          "text": "Aquí, cada ayuntamiento, comisaría y estación lo guarda por su cuenta."
+        },
+        {
+          "id": "s4",
+          "text": "trobat.cat trae esa idea aquí: un solo registro público, para todo el mundo."
+        },
+        {
+          "id": "s5",
+          "text": "Si pierdes algo, empieza por aquí. trobat.cat."
+        }
+      ],
+      "en": [
+        {
+          "id": "s1",
+          "text": "In South Korea, a friend of mine lost her handbag on the street."
+        },
+        {
+          "id": "s2",
+          "text": "An hour later, someone had registered it on a public website. She had it back that same day."
+        },
+        {
+          "id": "s3",
+          "text": "Here, every town hall, police station and train station keeps lost items on its own."
+        },
+        {
+          "id": "s4",
+          "text": "trobat.cat brings that idea here: one public register, for everyone."
+        },
+        {
+          "id": "s5",
+          "text": "If you lose something, start here. trobat.cat."
+        }
+      ]
+    },
+    "proves": {
+      "ca": [
+        {
+          "id": "s1",
+          "text": "I si algú intenta quedar-se la teva cartera fent-se passar per tu?"
+        },
+        {
+          "id": "s2",
+          "text": "A trobat.cat, qui troba un objecte hi anota detalls que no surten a la foto."
+        },
+        {
+          "id": "s3",
+          "text": "Per recuperar-lo, els has d'explicar tu: què hi havia a dins, una marca, el fons de pantalla."
+        },
+        {
+          "id": "s4",
+          "text": "I quan hi vas, et demanen el DNI. Si no tens proves, l'equip de suport t'ajuda."
+        },
+        {
+          "id": "s5",
+          "text": "Les teves coses, només per a tu. trobat.cat."
+        }
+      ],
+      "es": [
+        {
+          "id": "s1",
+          "text": "¿Y si alguien intenta quedarse tu cartera haciéndose pasar por ti?"
+        },
+        {
+          "id": "s2",
+          "text": "En trobat.cat, quien encuentra un objeto anota detalles que no salen en la foto."
+        },
+        {
+          "id": "s3",
+          "text": "Para recuperarlo, tienes que explicarlos tú: qué había dentro, una marca, el fondo de pantalla."
+        },
+        {
+          "id": "s4",
+          "text": "Y cuando vas, te piden el DNI. Si no tienes pruebas, el equipo de soporte te ayuda."
+        },
+        {
+          "id": "s5",
+          "text": "Tus cosas, solo para ti. trobat.cat."
+        }
+      ],
+      "en": [
+        {
+          "id": "s1",
+          "text": "What if someone tried to claim your wallet by pretending to be you?"
+        },
+        {
+          "id": "s2",
+          "text": "On trobat.cat, whoever finds an item notes down details that don't show in the photo."
+        },
+        {
+          "id": "s3",
+          "text": "To get it back, you have to describe them: what was inside, a mark, the lock screen."
+        },
+        {
+          "id": "s4",
+          "text": "And when you go, they'll ask for your ID. If you have no proof, our support team will help."
+        },
+        {
+          "id": "s5",
+          "text": "Your things, only for you. trobat.cat."
+        }
+      ]
+    }
+  }
+}

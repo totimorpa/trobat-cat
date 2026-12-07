@@ -1,0 +1,33 @@
+{
+  "language": "ca",
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Perds la cartera a Girona, el mòbil al metro de Barcelona, o les claus en un parc de Lleida. On ho vas a buscar?"
+    },
+    {
+      "id": "s2",
+      "text": "Avui, cada ajuntament, cada comissaria i cada estació guarda els objectes pel seu compte. Només a Barcelona n'arriben uns vint mil cada any."
+    },
+    {
+      "id": "s3",
+      "text": "trobat.cat els reuneix tots en un sol registre públic, obert a tothom."
+    },
+    {
+      "id": "s4",
+      "text": "Escriu què has perdut, o navega pel mapa: tria una província, i després el municipi. Cada objecte té la seva fitxa, amb on es va trobar i on el pots anar a recollir."
+    },
+    {
+      "id": "s5",
+      "text": "Per recuperar-lo, envia una sol·licitud amb detalls que només sàpigues tu. Quan hi vagis, et demanaran el DNI i proves que és teu. I si no en tens, l'equip de suport t'ajuda."
+    },
+    {
+      "id": "s6",
+      "text": "I si ets tu qui troba alguna cosa, registrar-la costa dos minuts: què és, on i quan l'has trobat, i on es pot recollir. Tindràs un enllaç privat per veure qui la reclama i marcar-la com a retornada."
+    },
+    {
+      "id": "s7",
+      "text": "trobat.cat. El que perds, en un sol lloc."
+    }
+  ]
+}
